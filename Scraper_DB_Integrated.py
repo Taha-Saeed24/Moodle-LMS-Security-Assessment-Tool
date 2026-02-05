@@ -426,7 +426,7 @@ def main():
     for url, unit in courses:
         print(f" - {unit.getUnitCode()} {unit.getUnitName()} ({unit.getOffering()},{unit.getYear()})")
 
-    VT_API_KEY = "e977de2268511368e039d72762a6d80d5d5bac5ea7338ee0b18f479814d82fc4"
+    VT_API_KEY = "" # VirusTotal API key here
     db = DBInserter("localhost", "root", "", "ScrapingToolDB")
 
     for course_url, unit in courses:
@@ -502,4 +502,5 @@ def main():
         process_reputation(VT_API_KEY, unit)
 
 if __name__ == "__main__":
+
     main()
